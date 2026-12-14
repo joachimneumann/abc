@@ -1,4 +1,4 @@
-ximport Charts
+import Charts
 import SwiftUI
 
 struct ContentView: View {
